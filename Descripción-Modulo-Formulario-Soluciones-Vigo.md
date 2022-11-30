@@ -1,7 +1,7 @@
 # DE DONDE VIENE
 Este MODULO es una copia del modulo jdcontact, que lo descargamos de :
-> www.j-download.com version:1.0.4
-
+> j-download version:1.0.4
+Que ahora me parece que ya no existe.(22/11/2023)
 # LAS DIFERENCIAS:
 
 - Eliminamos libreria de jquery que traía y cargaba, la cual nos daba problemas con otros componentes o modulos.
